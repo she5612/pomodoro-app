@@ -1,0 +1,16 @@
+{
+  "name": "Pomodoro App",
+  "short_name": "Pomodoro",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1e1e1e",
+  "theme_color": "#1e1e1e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "hourglass.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
